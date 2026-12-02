@@ -1,0 +1,2 @@
+# ADR-001 – Kanonisk motor (2026-12-02)
+Status: valgt. ES-moduler i JavaScript, Node 22 til batch og tests, samme moduler i browseren. Ingen dependencies eller transpilation. Begrundelse: ingen port-paritet, gratis statisk hosting, reproducerbar batch. Ulempe: IEEE-754 og ikke kryptografisk RNG; tolerance 1e-9 relativt i regnskaber, determinisme inden for samme motorversion. Browserens rendering må aldrig påvirke motoren. Faser i v0.2-tillægget har forrang. Fase 0–3 før politik.

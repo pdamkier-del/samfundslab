@@ -1,0 +1,2 @@
+# Statuslog
+2026-12-02 – fase 0: valgt kanonisk JS-motor, ODD, antagelses- og målekontrakter, keyed RNG og metrikkontroller. Fase 0-kodeprøver udført i JS-runtime (7 kontroller). CI-workflow foreslået/committes med fundament; remote kørsel endnu ikke bekræftet. Fase 1 er næste: populations-/økonomimotor og konkrete regnskaber. Ingen release endnu.

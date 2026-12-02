@@ -1,0 +1,4 @@
+# Målinger 0.1
+Gini: sum (2i−N−1)x_(i)/(N sum x), sorteret, i=1..N. Null for negativ, ikke-endelig, tom eller nulsum; ingen imputation. Ikke småstikprøve-korrigeret. Test lighed og koncentration. Anvend separat på indkomst/formue når de er implementeret.
+Frontareal: pi/18 sum R_j², modelradius², kun verificerede noder; 18 sektorer; ikke sand videnskabelig værdi. Test konstant radius 2 => 4pi.
+BNP-proxy: Y i reale vareenheder/år; Y/N pr. agent, Y/L pr. arbejdsenhed; null ved nulnævner. Vækst Y/Y_prev−1, null uden positiv foregående værdi. Flere indikatorer registreres når de er beregnelige; sundhed, frihed, politisk magt, levealder og tilfredshed er ikke tilgængelige i dette fundament. Ingen samlet score.

@@ -1,4 +1,5 @@
 # Statuslog
 2026-12-02 – fase 0: valgt kanonisk JS-motor, ODD, antagelses- og målekontrakter, keyed RNG og metrikkontroller. 7 JS-runtime kontroller bestod. CI tilføjet; remote kørsel endnu ikke bekræftet.
-2026-12-02 – fase 1, afgrænset økonomisk kerne: 20 seeds × 30 år med parrede skattevariationer, navneinvarians og regnskab; 500-års run med 1.000 agenter. 61 runtime assertions bestod. Node CI og browser ikke verificeret. Ingen fulde ideologipresets; ejer-/allokeringsregler mangler.
-2026-12-02 – fase 2, afgrænset videnskerne: 600 science-step runtime-kontroller på 20 seeds plus GPS undervisningscase, budgetter, krav, adoptionstid og ingen tidlig effekt. Integrations-tests tilføjet, endnu ikke kørt i Node CI. Se SCIENCE.md. Næste: browser-vertikalslice, integration, reel releasekontrol.
+2026-12-02 – fase 1, afgrænset økonomisk kerne: 20 seeds × 30 år med parrede skattevariationer, navneinvarians og regnskab; 500-års run med 1.000 agenter. 61 runtime assertions bestod. Ingen fulde ideologipresets; ejer-/allokeringsregler mangler.
+2026-12-02 – fase 2, afgrænset videnskerne: 600 science-step runtime-kontroller på 20 seeds plus GPS undervisningscase (adopteret år 9), budgetter, krav, adoptionstid og ingen tidlig effekt. Integrations-tests tilføjet.
+2026-12-02 – fase 3: statisk dansk browserkandidat med to samfund, controls, cirkler, historik, tidsserie og eksport. Browser og CI endnu ikke verificeret; ikke live. Næste: kør integration og browseraccept, ret fejl, verificér Pages.

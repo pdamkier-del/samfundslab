@@ -1,2 +1,3 @@
 # Statuslog
-2026-12-02 – fase 0: valgt kanonisk JS-motor, ODD, antagelses- og målekontrakter, keyed RNG og metrikkontroller. Fase 0-kodeprøver udført i JS-runtime (7 kontroller). CI-workflow foreslået/committes med fundament; remote kørsel endnu ikke bekræftet. Fase 1 er næste: populations-/økonomimotor og konkrete regnskaber. Ingen release endnu.
+2026-12-02 – fase 0: valgt kanonisk JS-motor, ODD, antagelses- og målekontrakter, keyed RNG og metrikkontroller. 7 JS-runtime kontroller bestod. CI tilføjet; remote kørsel endnu ikke bekræftet.
+2026-12-02 – fase 1, afgrænset økonomisk kerne: 20 seeds × 30 år med parrede skattevariationer, navneinvarians og regnskab; 500-års run med 1.000 agenter. 61 runtime assertions bestod. Node CI og browser ikke verificeret. Ingen fulde ideologipresets; ejer-/allokeringsregler mangler. Se ECONOMY.md. Næste: fase 2 videns-DAG og feedback.

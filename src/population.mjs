@@ -1,0 +1,2 @@
+import {random} from './rng.mjs';
+export function population(c){const agents=Array.from({length:c.populationSize},(_,id)=>({id,skill:.5+random(c.seed,"population",id,"skill"),interest:random(c.seed,"population",id,"interest"),capital:.25+random(c.seed,"population",id,"capital")*2}));const total=agents.reduce((s,a)=>s+a.capital,0);return agents.map(a=>({...a,capital:a.capital*2*c.populationSize/total}));}
